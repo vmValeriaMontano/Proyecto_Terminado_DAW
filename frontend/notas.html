@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GradeUp | Notas</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>GradeUp</h2>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="alumnos.html">Alumnos</a></li>
+      <li><a href="maestros.html">Maestros</a></li>
+      <li><a href="materias.html">Materias</a></li>
+      <li><a href="notas.html" class="active">Notas</a></li>
+      <li><a href="login.html" class="logout">Cerrar sesión</a></li>
+    </ul>
+  </nav>
+
+  <main class="container mt-4">
+    <h2 class="text-center text-primary">Gestión de Notas</h2>
+
+    <!-- FORMULARIO DE NOTAS -->
+    <section class="card p-3 shadow mt-3">
+      <h4 class="mb-3 text-purple">Agregar Nota</h4>
+
+      <form id="formNota">
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <label for="idInscripcion" class="form-label">ID Inscripción:</label>
+            <input type="number" id="idInscripcion" class="form-control" required>
+          </div>
+          <div class="col-md-2">
+            <label for="nota1" class="form-label">Nota 1:</label>
+            <input type="number" id="nota1" class="form-control" min="0" max="10" required>
+          </div>
+          <div class="col-md-2">
+            <label for="nota2" class="form-label">Nota 2:</label>
+            <input type="number" id="nota2" class="form-control" min="0" max="10" required>
+          </div>
+          <div class="col-md-2">
+            <label for="nota3" class="form-label">Nota 3:</label>
+            <input type="number" id="nota3" class="form-control" min="0" max="10" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Agregar Nota</button>
+      </form>
+    </section>
+
+    <!-- TABLA DE NOTAS -->
+    <h1>Gestión de Notas</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Alumno</th>
+          <th>Materia</th>
+          <th>Nota 1</th>
+          <th>Nota 2</th>
+          <th>Nota 3</th>
+          <th>Promedio</th>
+        </tr>
+      </thead>
+      <tbody id="tablaNotas">
+        <!-- Llenado dinámico -->
+      </tbody>
+    </table>
+  </main>
+
+
+  <footer>
+    <p>© 2025 GradeUp</p>
+  </footer>
+    <script src="js/main.js"></script>
+    <script src="js/notas.js"></script>
+</body>
+</html>

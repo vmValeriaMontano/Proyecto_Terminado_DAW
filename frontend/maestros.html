@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GradeUp | Maestros</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+  <nav class="navbar">
+    <h2>GradeUp</h2>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="alumnos.html">Alumnos</a></li>
+      <li><a href="maestros.html" class="active">Maestros</a></li>
+      <li><a href="materias.html">Materias</a></li>
+      <li><a href="notas.html">Notas</a></li>
+      <li><a href="login.html" class="logout">Cerrar sesión</a></li>
+    </ul>
+  </nav>
+
+  <main class="container mt-4">
+    <h2 class="text-center text-primary">Gestión de Maestros</h2>
+
+    <!-- FORMULARIO DE MAESTRO -->
+    <section class="card p-3 shadow mt-3">
+      <h4 class="mb-3 text-purple">Agregar Maestro</h4>
+
+      <form id="formMaestro">
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="nombre" class="form-label">Nombre:</label>
+            <input type="text" id="nombre" class="form-control" required>
+          </div>
+          <div class="col-md-6">
+            <label for="apellido" class="form-label">Apellido:</label>
+            <input type="text" id="apellido" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="dui" class="form-label">DUI:</label>
+            <input type="text" id="dui" class="form-control" required>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col-md-6">
+            <label for="materia" class="form-label">Materia que imparte:</label>
+            <input type="text" id="materia" class="form-control" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Agregar Maestro</button>
+      </form>
+    </section>
+
+    <!-- TABLA DE MAESTROS -->
+    <section class="card p-3 shadow mt-4">
+      <h1>Lista de Maestros</h1>
+      <table class="table table-striped text-center">
+        <thead class="table-primary">
+          <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>DUI</th>
+          </tr>
+        </thead>
+        <tbody id="tablaMaestros">
+          <!-- Llenado dinámico -->
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 GradeUp</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/maestros.js"></script>
+</body>
+</html>
